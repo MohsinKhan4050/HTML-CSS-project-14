@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Portfolio Website using HTML & CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav class="navBar">
+            <div class="logo">
+                <img src="images/logo.png" alt="" class="logo_img">
+            </div>
+            <ul class="navbar_list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Latest</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <form action="#" class="search_form">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="search here..." autofocus>
+            </form>
+
+        </nav>
+        <i class="fa-solid fa-bars" id="toggle_bar"></i>
+    </header>
+
+    <section class="hero">
+        <div class="hero_details">
+            <p>Hello, It's Me</p>
+            <h1>Alax Kavan</h1>
+            <p>And I am <span class="intro">FrontEnd Website Developer</span></p>
+            <div class="hero_btn">
+                <a href="#" class="about_btn">About Me</a>
+                <a href="#" class="Follow_btn">Follow Me</a>
+            </div>
+        </div>
+
+        <div class="hero_img">
+            <img src="images/girl.png" alt="">
+        </div>
+      
+        <div class="social_icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+    </section>
+
+    <script>
+
+        let navBarEl = document.querySelector(".navbar_list");
+        let menuIcon = document.querySelector("#toggle_bar");
+
+        function updateMenu() {
+            navBarEl.classList.toggle("active")
+        }
+        menuIcon.addEventListener("click", updateMenu)
+
+    </script>
+</body>
+
+</html>
